@@ -11,7 +11,7 @@
 **A professional, production-ready admin dashboard interface built for modern SaaS platforms.**  
 Designed for analytics, user management, and business monitoring.
 
-[🌐 Live Demo](https://saas-admin-dashboard-kappa.vercel.app/) • [📦 Source Code](https://github.com/AdityaS62/saas-admin-dashboard) • [🐛 Report Bug](https://github.com/AdityaS62/saas-admin-dashboard/issues)
+[🌐 Live Demo](https://nova-saas-admin-dashboard.vercel.app) • [📦 Source Code](https://github.com/AdityaS62/saas-admin-dashboard) • [🐛 Report Bug](https://github.com/AdityaS62/saas-admin-dashboard/issues)
 
 </div>
 
